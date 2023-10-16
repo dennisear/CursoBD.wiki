@@ -9,6 +9,9 @@
 
   > **1.2** [Oracle Database](https://github.com/dennisear/CursoBD/files/12386807/Oracle.pdf)
 
+  > **1.3** [Cuaderno PL/SQL 1](https://github.com/dennisear/CursoBD/files/12911149/CuadernoPLSQL.1.pdf)
+
+
 ***
 **2. GRUPAL**
 
