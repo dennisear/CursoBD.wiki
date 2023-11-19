@@ -11,6 +11,8 @@
 
   > **1.3** [Cuaderno PL/SQL 1](https://github.com/dennisear/CursoBD/files/12911149/CuadernoPLSQL.1.pdf)
 
+  > **1.4** [Cuaderno PL/SQL 2](https://github.com/dennisear/CursoBD/files/13401820/CuadernoPLSQL.pdf)
+
 
 ***
 **2. GRUPAL**
