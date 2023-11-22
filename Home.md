@@ -19,6 +19,7 @@
 
 
   > **2.1** [ProyectoGrupal (1era entrega)](https://github.com/dennisear/CursoBD/files/12569748/ProyectoGrupal.pdf)
+
   > **2.1** [ProyectoGrupal (Entrega final)](https://github.com/dennisear/CursoBD/files/13440080/ProyectoBD_Final.pdf)
 
 
